@@ -43,11 +43,11 @@ export const projects = [
   },
   {
     title: "Zenith Studio",
-    description: "Zenith Studio is a premium web platform built to demonstrate advanced animated layouts, immersive user interaction, and robust state systems. Integrating high-performance front-end elements with custom theme controls, it delivers a striking digital space that balances responsive structure with bold artistic design. Optimized for smooth transitions and high SEO performance.",
+    description: "When a citizen logs a complaint (e.g., a broken streetlight, illegal dumping, or a pothole), the system automatically categorizes and routes the ticket to the exact department responsible. This eliminates bureaucratic bottlenecks where issues sit in the wrong inbox for weeks.",
     category: "Web Development / UI Design",
     image: "/zenith.png",
-    liveLink: "https://agrifiapp.vercel.app/",
-    githubLink: "https://github.com/DevanshPatel07/agrifiapp",
+    liveLink: "https://ps-crm-sigma.vercel.app/",
+    githubLink: "https://github.com/Devanshpatel07/PS-CRM",
     tags: ["React", "Supabase", "Tailwind", "TypeScript"]
   }
 ];
