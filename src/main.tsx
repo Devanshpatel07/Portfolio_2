@@ -42,7 +42,7 @@ export const projects = [
     tags: ["Next.js", "Tailwind", "TypeScript"]
   },
   {
-    title: "Zenith Studio",
+    title: "PS-CRM",
     description: "When a citizen logs a complaint (e.g., a broken streetlight, illegal dumping, or a pothole), the system automatically categorizes and routes the ticket to the exact department responsible. This eliminates bureaucratic bottlenecks where issues sit in the wrong inbox for weeks.",
     category: "Web Development / UI Design",
     image: "/zenith.png",
